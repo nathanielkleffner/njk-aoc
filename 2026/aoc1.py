@@ -1,6 +1,6 @@
 count = {}
 
-with open(r"aoc1.txt", "r") as file:
+with open(r"aoc.txt", "r") as file:
     for line in file:
         line = line.strip()
         count[line] = count.get(line, 0) + 1
