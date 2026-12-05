@@ -6,7 +6,10 @@ with open(r"aoc.txt", "r") as file:
         line = line.strip()
         barcodes.append(line)
 
+barcode = "".join(barcodes)
+print(barcodes)
 sum = 0
+
 for barcode in barcodes:
     for k in range(1,len(barcode)+1):
         buckets: dict[int, list[str]] = {}
