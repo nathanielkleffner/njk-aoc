@@ -23,6 +23,8 @@ for line in lines:
         between[x[0]] = [x[-1], x[-3]]
         where_to_go[x[0]] = 'between'
 
+#part 1
+
 def apply(loc, x, y):
     return (loc[0] + x, loc[1] + y)
 
@@ -39,6 +41,5 @@ def find(start):
     if where == 'between':
         a, b = between[start]
         return get_between(find(a), find(b))
-
 result = find('X')
 print(f"{int(result[0])},{int(result[1])}")
